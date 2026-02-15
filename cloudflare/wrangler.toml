@@ -1,0 +1,14 @@
+name = "omi-expense-tracker"
+main = "src/index.js"
+compatibility_date = "2024-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "expense-tracker-db"
+database_id = "ed346231-340d-4b52-b44d-1f19096b971b"
+
+[vars]
+# Set these via `wrangler secret put` instead for production
+# OPENAI_API_KEY = ""
+# OMI_APP_ID = ""
+# OMI_APP_SECRET = ""

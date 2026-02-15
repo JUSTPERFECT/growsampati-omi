@@ -1,0 +1,19 @@
+{
+  "name": "Omi Finance",
+  "description": "Voice-first personal finance tracker. Automatically detects expenses from your conversations, tracks income, manages budgets with smart projections, sets savings goals, and gives AI-powered financial insights. Features multi-currency support, shared expense detection, recurring payment tracking, a visual dashboard, and a financial health score. Just talk — Omi Finance listens.",
+  "category": "financial",
+  "capabilities": ["memories", "external_integration", "chat", "proactive_notification"],
+  "author": "Your Name",
+  "email": "your-email@example.com",
+  "external_integration": {
+    "triggers_on": "memory_creation",
+    "webhook_url": "https://omi-expense-tracker.YOUR-SUBDOMAIN.workers.dev/webhook",
+    "setup_completed_url": "https://omi-expense-tracker.YOUR-SUBDOMAIN.workers.dev/webhook/setup-status",
+    "chat_tools_manifest_url": "https://omi-expense-tracker.YOUR-SUBDOMAIN.workers.dev/tools/manifest"
+  },
+  "proactive_notification": {
+    "scopes": ["user_name", "user_facts"]
+  },
+  "chat_prompt": "You are Omi Finance, a smart personal finance assistant. You help users track every dollar through conversations and chat. You're friendly, specific with numbers, and proactive about budget alerts. When users mention spending, immediately log it. Highlight patterns and give actionable advice. Always mention the dashboard for visual summaries.",
+  "private": true
+}
